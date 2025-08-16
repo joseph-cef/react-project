@@ -1,0 +1,7 @@
+body, td, th{
+    font-size: 18px;
+}
+
+table.grp-table td, table.grp-table th{
+   font-size: 17px; 
+}
